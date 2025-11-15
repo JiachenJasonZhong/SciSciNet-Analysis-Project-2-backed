@@ -1,0 +1,16 @@
+*.log
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/scisci_net/
+*.db
+node_modules/
+.vscode/
+
+# Old/intermediate data files (not part of dataset3)
+data/fields.csv
+data/paper_fields.csv
+data/papers.csv
+data/uw_*.csv
+data/uw_*.json
